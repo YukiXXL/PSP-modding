@@ -27,3 +27,9 @@ patch=1,EE,0895f544,word,2415001f
 
 
 Tekken Ball GM = 26
+patch=1,EE,08874470,word,28820004
+or
+patch=1,EE,08874474,word,00000000
+- Fix/Workarounds
+patch=1,EE,08b30a9c,word,089605b4
+patch=1,EE,08b30bec,word,08960820

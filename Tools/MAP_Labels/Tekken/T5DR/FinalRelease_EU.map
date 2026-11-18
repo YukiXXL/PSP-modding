@@ -88,48 +88,133 @@
 .undef	Fun_isPracticeGM
 
 08b30a04:
-.word	GameMode_CursorSelect	;Arcade
-.word	Demo
-.word	Story
-.word	VS
-.word	Team Battle
-.word	Time Attack
-.word	Survival
-.word	Training (Old)
+.word	GameMode_CursorSelect	;00_Arcade
+.word	01_Demo
+.word	02_Story
+.word	03_VS
+.word	04_Team Battle
+.word	05_Time Attack
+.word	06_Survival
+.word	07_Training (Old)
 .word	08
-.word	Customize
-.word	Gold Rush
-.word	Command Attack
+.word	09_Customize
+.word	0A_Gold Rush
+.word	0B_Command Attack
 .word	0C
-.word	Practice Freestyle
-.word	Practice Command Training
-.word	Practice VS CPU Training
-.word	Practice Defensive Training
-.word	Ghost Fight
-.word	Practice Tutorial (second time)
-.word	Practice Tutorial (first time)
-.word	Tekken Dojo
-.word	15
-.word	16
-.word	17
-.word	18
-.word	19
-.word	1A
-.word	1B
-.word	1C
+.word	0D_Practice	;Freestyle
+.word	0E_Practice	;Command Training
+.word	0F_Practice	;VS CPU Training
+.word	10_Practice	;Defensive Training
+.word	11_Ghost Fight
+.word	12_Practice Tutorial	;second time
+.word	13_Practice Tutorial	;first time
+.word	14_Tekken Dojo	;Yurin Dojo
+.word	15_Tekken Dojo	;Free Battle
+.word	16_Tekken Dojo	;Challenge (Roulette Battle)
+.word	17_Tekken Dojo	;League Match
+.word	18_Tekken Dojo	;Ranking Tournament
+.word	19_Tekken Dojo	;Survival Tournament
+.word	1A_Tekken Dojo	;Challenge (Time Attack)
+.word	1B_Tekken Dojo	;Challenge (Survival)
+.word	1C_Tekken Dojo	;Challenge (Gold Rush)
 .word	1D
-.word	Tekken Bowl
+.word	1E_Tekken Bowl
 .word	1F
 .word	20
 .word	21
-.word	Network VS Battle
+.word	22_Network VS Battle
 .word	23
-.word	Network Team Battle
-.word	Network Tekken Bowl
-.word	Network Tekken Ball
+.word	24_Network Team Battle
+.word	25_Network Tekken Bowl
+.word	26_Network Tekken Ball
 .word	27
-.word	Music
+.word	28_Music
 .word	29
+.word	GameMode_CharaSelect1	;00_Arcade
+.word	01_Demo
+.word	02_Story
+.word	03_VS
+.word	04_Team Battle
+.word	05_Time Attack
+.word	06_Survival
+.word	07_Training (Old)
+.word	08
+.word	09_Customize
+.word	0A_Gold Rush
+.word	0B_Command Attack
+.word	0C
+.word	0D_Practice	;Freestyle
+.word	0E_Practice	;Command Training
+.word	0F_Practice	;VS CPU Training
+.word	10_Practice	;Defensive Training
+.word	11_Ghost Fight
+.word	12_Practice Tutorial	;second time
+.word	13_Practice Tutorial	;first time
+.word	14_Tekken Dojo	;Yurin Dojo
+.word	15_Tekken Dojo	;Free Battle
+.word	16_Tekken Dojo	;Challenge (Roulette Battle)
+.word	17_Tekken Dojo	;League Match
+.word	18_Tekken Dojo	;Ranking Tournament
+.word	19_Tekken Dojo	;Survival Tournament
+.word	1A_Tekken Dojo	;Challenge (Time Attack)
+.word	1B_Tekken Dojo	;Challenge (Survival)
+.word	1C_Tekken Dojo	;Challenge (Gold Rush)
+.word	1D
+.word	1E_Tekken Bowl
+.word	1F
+.word	20
+.word	21
+.word	22_Network VS Battle
+.word	23
+.word	24_Network Team Battle
+.word	25_Network Tekken Bowl
+.word	26_Network Tekken Ball
+.word	27
+.word	28_Music
+.word	29
+.word	GameMode_CharaSelect2	;00_Arcade
+.word	01_Demo
+.word	02_Story
+.word	03_VS
+.word	04_Team Battle
+.word	05_Time Attack
+.word	06_Survival
+.word	07_Training (Old)
+.word	08
+.word	09_Customize
+.word	0A_Gold Rush
+.word	0B_Command Attack
+.word	0C
+.word	0D_Practice	;Freestyle
+.word	0E_Practice	;Command Training
+.word	0F_Practice	;VS CPU Training
+.word	10_Practice	;Defensive Training
+.word	11_Ghost Fight
+.word	12_Practice Tutorial	;second time
+.word	13_Practice Tutorial	;first time
+.word	14_Tekken Dojo	;Yurin Dojo
+.word	15_Tekken Dojo	;Free Battle
+.word	16_Tekken Dojo	;Challenge (Roulette Battle)
+.word	17_Tekken Dojo	;League Match
+.word	18_Tekken Dojo	;Ranking Tournament
+.word	19_Tekken Dojo	;Survival Tournament
+.word	1A_Tekken Dojo	;Challenge (Time Attack)
+.word	1B_Tekken Dojo	;Challenge (Survival)
+.word	1C_Tekken Dojo	;Challenge (Gold Rush)
+.word	1D
+.word	1E_Tekken Bowl
+.word	1F
+.word	20
+.word	21
+.word	22_Network VS Battle
+.word	23
+.word	24_Network Team Battle
+.word	25_Network Tekken Bowl
+.word	26_Network Tekken Ball
+.word	27
+.word	28_Music
+.word	29
+
 08960468:
 .undef	Select One Chara
 08960578:
@@ -146,9 +231,6 @@
 .undef	None
 0896049c:
 .undef	None
-
-08b30b54:
-.word	GameMode_SelectChara	;Arcade
 
 08986c98:
 .undef	Fun_SaveGMSubMenuItem
