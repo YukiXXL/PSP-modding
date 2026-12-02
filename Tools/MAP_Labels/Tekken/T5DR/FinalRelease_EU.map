@@ -123,7 +123,7 @@
 .word	20
 .word	21
 .word	22_Network VS Battle
-.word	23
+.word	23_Network Game Share
 .word	24_Network Team Battle
 .word	25_Network Tekken Bowl
 .word	26_Network Tekken Ball
@@ -165,7 +165,7 @@
 .word	20
 .word	21
 .word	22_Network VS Battle
-.word	23
+.word	23_Network Game Share
 .word	24_Network Team Battle
 .word	25_Network Tekken Bowl
 .word	26_Network Tekken Ball
@@ -207,7 +207,7 @@
 .word	20
 .word	21
 .word	22_Network VS Battle
-.word	23
+.word	23_Network Game Share
 .word	24_Network Team Battle
 .word	25_Network Tekken Bowl
 .word	26_Network Tekken Ball
